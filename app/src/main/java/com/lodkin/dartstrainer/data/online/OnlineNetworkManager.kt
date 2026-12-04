@@ -1,4 +1,3 @@
-```kotlin
 package com.lodkin.dartstrainer.data.online
 
 import kotlinx.coroutines.Dispatchers
@@ -623,4 +622,3 @@ object OnlineNetworkManager {
         } catch (e: Exception) { emptyList() }
     }
 }
-```
