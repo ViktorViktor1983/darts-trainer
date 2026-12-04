@@ -1,4 +1,3 @@
-```kotlin
 package com.lodkin.dartstrainer.data
 
 import android.content.Context
@@ -73,5 +72,3 @@ object FriendsStorage {
         friends.removeAll { it.nickname == nickname }
         saveFriends(context, friends)
     }
-}
-```
