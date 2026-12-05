@@ -5,11 +5,6 @@ plugins {
     id("com.google.devtools.ksp") version "2.0.20-1.0.24"
 }
 
-repositories {
-    google()
-    mavenCentral()
-}
-
 android {
     namespace = "com.lodkin.dartstrainer"
     compileSdk = 34
@@ -43,7 +38,7 @@ android {
         }
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("releaseConfig")
+            signingConfig = signingConfigs.GetByName("releaseConfig")
         }
     }
     compileOptions {
@@ -74,5 +69,10 @@ dependencies {
 
     // --- НОВЫЕ БИБЛИОТЕКИ ДЛЯ СВЯЗИ С СЕРВЕРОМ ---
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
+    implementation("releaseConfig") {
+        isMinifyEnabled = false
+        signingConfig = signingConfigs.GetByName("releaseConfig")
+    }
+    implementation("androidx.core:core-ktx:1.13.1")
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.2.2")
 }
