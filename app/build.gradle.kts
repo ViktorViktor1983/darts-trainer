@@ -38,7 +38,7 @@ android {
         }
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.GetByName("releaseConfig")
+            signingConfig = signingConfigs.getByName("releaseConfig")
         }
     }
     compileOptions {
@@ -69,10 +69,5 @@ dependencies {
 
     // --- НОВЫЕ БИБЛИОТЕКИ ДЛЯ СВЯЗИ С СЕРВЕРОМ ---
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
-    implementation("releaseConfig") {
-        isMinifyEnabled = false
-        signingConfig = signingConfigs.GetByName("releaseConfig")
-    }
-    implementation("androidx.core:core-ktx:1.13.1")
-    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.2.2")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
 }
